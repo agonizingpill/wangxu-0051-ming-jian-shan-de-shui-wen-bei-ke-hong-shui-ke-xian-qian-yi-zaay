@@ -50,3 +50,27 @@ IDW 使用 160 m 内且同测网的参照、距离平方倒数，入选至少四
 ├── .env.example                     本地启动所需的环境变量示例
 └── docker-compose.yml               编排网关、API、worker、PostgreSQL 与 Redis
 ```
+
+## 估高法比选与全网选法（河街 / 山口）
+
+地志室对同一测网遴选新单估高法：往次签卡按**河街**（展台多，`|Δ| ≥ 2 cm` 即修线）与**山口**（展台少，`|Δ| ≥ 5 cm` 即再进山一趟）分组；每张卡只用其**原工作表上的标石**，分别重算**距权估高**（`domain/idw.py` 的距离平方倒数 IDW，旧版算法）与**最近标石高度**，再与卡上实高比较。迟到签卡（`late=true` 或晚于比选截止）剔除、留待下次比选。判据预登记为：先比两地各自阈值下的超限卡次总数，平手再比全网合并 MAE。
+
+随仓库附合成比选台账 `backend/data/ledger_hejie_shankou.json`（河街 14 张、山口 6 张在比；河街/山口各 1 张迟到剔除；14 块同网标石）。本次核算结果（由脚本生成，非手填）：
+
+| 范围 | 方法 | MAE | 最大绝对差 | 阈值超限卡次 | 触发处置 |
+|---|---|---|---|---|---|
+| 全网 20 卡 | 距权估高 `idw` | 1.17 cm | 5.39 cm | **2**（CARD-HE-13、CARD-SK-06） | 河街修线 1、山口进山 1 |
+| 全网 20 卡 | 最近标石 `nearest` | 2.37 cm | 9.20 cm | 8 | 河街修线 5、山口进山 3 |
+| 河街 14 卡（2 cm） | idw / nearest | 0.96 / 1.38 cm | 2.04 / 2.30 cm | 1 / 5 | 修线 1 / 5 |
+| 山口 6 卡（5 cm） | idw / nearest | 1.68 / 4.70 cm | 5.39 / 9.20 cm | 1 / 3 | 进山 1 / 3 |
+
+结论：**全网统一采用距权估高 `idw`**（费用敏感性 1:1～1:20 均不变）；残余风险是山口 CARD-SK-06（5.39 cm）已越 5 cm 线、河街 CARD-HE-13（2.04 cm）贴线，建议下次比选前在山口补录同网标石，与两张迟到卡一并重算。完整工作表（逐卡明细、两地得失、费用敏感性、迟到清单、签署区）由脚本写入仓库根目录 **`估高法比选工作表.md`**，机读产物在 `artifacts/method_comparison.{csv,json}`。
+
+实现与运行：
+
+- `domain/method_compare.py`：纯函数比选引擎、Markdown/CSV 工作表渲染、台账加载与**原子文件策略**（临时文件 + fsync + `os.replace` + `.bak`；切换中断或文件损坏时回退旧版 `idw`）。
+- `domain/method_policy.py` + `migrations/040_method_selection.sql`：`method_comparisons` 留存每次工作表；`method_policy_state` 单行当前策略 + `method_policy_history` 版本历史，激活在单事务内提交，中断回滚则旧版继续给新单估高。`interpolation_sheets.review` 生成新复核单时读取当前策略（默认 `idw`，与旧版逐式一致），结果带 `method` 字段。
+- `domain/method_compare_routes.py`：`POST /method-comparison/evaluate`（ operator/admin，直接对台账 JSON 出报告）、`POST /method-comparison/run?cutoff=`（从在库签卡重建并留存，201）、`GET /method-comparison/latest`、`GET /method-comparisons/{id}`、`GET /method-policy`、`POST /method-policy/activate`（admin，`{method, comparison_id?, note?}`）。
+- 自检（无需数据库）：`cd backend && python -I tests/test_method_compare.py`（16 项，含边界阈值、迟到剔除、数据驱动选法、中断换法保留旧版）；`tests/test_method_policy_db.py` 在可达 PostgreSQL 时跑 3 项事务/重建集成测试，否则自动跳过。
+- 离线出表：`cd backend && python -I scripts/method_compare.py`（可用 `--ledger/--cutoff/--worksheet/--outdir/--no-activate` 调整）。
+- 容器内对在库签卡出表：先 `docker compose exec -T backend python -I scripts/seed_method_ledger.py` 导入合成台账，再 `docker compose exec -T backend python -I scripts/method_compare.py --db --cutoff 2026-12-07T12:00:00+08:00 --activate-db --actor admin --outdir /tmp/mc --worksheet /tmp/估高法比选工作表.md --policy-file /tmp/mc/method_policy.json`（工作表同时持久化在 `method_comparisons.worksheet_md`，可经 `GET /method-comparison/latest` 读取）；或登录后直接调 `POST /method-comparison/run` 与 `POST /method-policy/activate`。

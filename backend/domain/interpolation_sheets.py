@@ -5,7 +5,7 @@ import json
 from psycopg.types.json import Jsonb
 
 from core.errors import DomainError
-from domain import benchmarks,idw,relocations,river_index
+from domain import benchmarks,idw,method_policy,relocations,river_index
 
 
 def fingerprint(rows):
@@ -18,7 +18,8 @@ def review(conn,code):
         raise DomainError(409,"Historical replica is already certified")
     origin=river_index.mark(conn,move["origin"])
     rows=benchmarks.references(conn,origin["survey"])
-    estimates=idw.model(rows,move["east_m"],move["north_m"])
+    method=method_policy.get_active_method(conn)
+    estimates=idw.model(rows,move["east_m"],move["north_m"],method=method)
     estimates["vertical_datum"]=origin["vertical_datum"]
     estimates["survey"]=origin["survey"]
     digest=fingerprint(rows)

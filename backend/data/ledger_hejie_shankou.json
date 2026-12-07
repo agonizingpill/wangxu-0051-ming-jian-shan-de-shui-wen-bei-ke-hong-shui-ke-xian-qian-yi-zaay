@@ -1,0 +1,1125 @@
+{
+  "meta": {
+    "title": "河街/山口往次签卡原工作表台账",
+    "survey": "SUR-HE-SHAN",
+    "vertical_datum": "DAT-HE-SHAN",
+    "cutoff": "2026-12-07T12:00:00+08:00",
+    "note": "每张卡 benchmarks 为该卡原工作表当时登记的同测网标石；actual_height_m 为卡上实高。"
+  },
+  "cards": [
+    {
+      "card": "CARD-HE-01",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-01",
+      "signed_at": "2026-11-03T10:12:00+08:00",
+      "east_m": 5,
+      "north_m": 5,
+      "actual_height_m": 12.013,
+      "benchmarks": [
+        {
+          "code": "HJ-A",
+          "mark": "SILL-HJA",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 0,
+          "height_m": 12.0
+        },
+        {
+          "code": "HJ-B",
+          "mark": "SILL-HJB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 20,
+          "height_m": 12.03
+        },
+        {
+          "code": "HJ-C",
+          "mark": "SILL-HJC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 0,
+          "height_m": 12.02
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-02",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-02",
+      "signed_at": "2026-11-04T09:40:00+08:00",
+      "east_m": 15,
+      "north_m": 8,
+      "actual_height_m": 12.024,
+      "benchmarks": [
+        {
+          "code": "HJ-A",
+          "mark": "SILL-HJA",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 0,
+          "height_m": 12.0
+        },
+        {
+          "code": "HJ-C",
+          "mark": "SILL-HJC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 0,
+          "height_m": 12.02
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-03",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-03",
+      "signed_at": "2026-11-05T14:05:00+08:00",
+      "east_m": 8,
+      "north_m": 15,
+      "actual_height_m": 12.034,
+      "benchmarks": [
+        {
+          "code": "HJ-A",
+          "mark": "SILL-HJA",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 0,
+          "height_m": 12.0
+        },
+        {
+          "code": "HJ-B",
+          "mark": "SILL-HJB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 20,
+          "height_m": 12.03
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-04",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-04",
+      "signed_at": "2026-11-06T10:20:00+08:00",
+      "east_m": 15,
+      "north_m": 15,
+      "actual_height_m": 12.028,
+      "benchmarks": [
+        {
+          "code": "HJ-B",
+          "mark": "SILL-HJB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 20,
+          "height_m": 12.03
+        },
+        {
+          "code": "HJ-C",
+          "mark": "SILL-HJC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 0,
+          "height_m": 12.02
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-05",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-05",
+      "signed_at": "2026-11-07T11:00:00+08:00",
+      "east_m": 25,
+      "north_m": 5,
+      "actual_height_m": 12.029,
+      "benchmarks": [
+        {
+          "code": "HJ-C",
+          "mark": "SILL-HJC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 0,
+          "height_m": 12.02
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-F",
+          "mark": "SILL-HJF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 10,
+          "height_m": 12.06
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-06",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-06",
+      "signed_at": "2026-11-08T15:30:00+08:00",
+      "east_m": 30,
+      "north_m": 12,
+      "actual_height_m": 12.054,
+      "benchmarks": [
+        {
+          "code": "HJ-C",
+          "mark": "SILL-HJC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 0,
+          "height_m": 12.02
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-F",
+          "mark": "SILL-HJF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 10,
+          "height_m": 12.06
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-07",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-07",
+      "signed_at": "2026-11-09T09:15:00+08:00",
+      "east_m": 35,
+      "north_m": 5,
+      "actual_height_m": 12.037,
+      "benchmarks": [
+        {
+          "code": "HJ-C",
+          "mark": "SILL-HJC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 0,
+          "height_m": 12.02
+        },
+        {
+          "code": "HJ-F",
+          "mark": "SILL-HJF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 10,
+          "height_m": 12.06
+        },
+        {
+          "code": "HJ-H",
+          "mark": "SILL-HJH",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 40,
+          "height_m": 12.09
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-08",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-08",
+      "signed_at": "2026-11-10T10:45:00+08:00",
+      "east_m": 25,
+      "north_m": 25,
+      "actual_height_m": 12.073,
+      "benchmarks": [
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-F",
+          "mark": "SILL-HJF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 10,
+          "height_m": 12.06
+        },
+        {
+          "code": "HJ-G",
+          "mark": "SILL-HJG",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 40,
+          "height_m": 12.07
+        },
+        {
+          "code": "HJ-H",
+          "mark": "SILL-HJH",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 40,
+          "height_m": 12.09
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-09",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-09",
+      "signed_at": "2026-11-11T13:20:00+08:00",
+      "east_m": 12,
+      "north_m": 30,
+      "actual_height_m": 12.061,
+      "benchmarks": [
+        {
+          "code": "HJ-B",
+          "mark": "SILL-HJB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 20,
+          "height_m": 12.03
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-G",
+          "mark": "SILL-HJG",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 40,
+          "height_m": 12.07
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-10",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-10",
+      "signed_at": "2026-11-12T09:50:00+08:00",
+      "east_m": 5,
+      "north_m": 35,
+      "actual_height_m": 12.048,
+      "benchmarks": [
+        {
+          "code": "HJ-B",
+          "mark": "SILL-HJB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 20,
+          "height_m": 12.03
+        },
+        {
+          "code": "HJ-G",
+          "mark": "SILL-HJG",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 40,
+          "height_m": 12.07
+        },
+        {
+          "code": "HJ-H",
+          "mark": "SILL-HJH",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 40,
+          "height_m": 12.09
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-11",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-11",
+      "signed_at": "2026-11-13T14:10:00+08:00",
+      "east_m": 30,
+      "north_m": 35,
+      "actual_height_m": 12.085,
+      "benchmarks": [
+        {
+          "code": "HJ-F",
+          "mark": "SILL-HJF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 10,
+          "height_m": 12.06
+        },
+        {
+          "code": "HJ-G",
+          "mark": "SILL-HJG",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 40,
+          "height_m": 12.07
+        },
+        {
+          "code": "HJ-H",
+          "mark": "SILL-HJH",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 40,
+          "height_m": 12.09
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-12",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-12",
+      "signed_at": "2026-11-14T10:05:00+08:00",
+      "east_m": 20,
+      "north_m": 10,
+      "actual_height_m": 12.042,
+      "benchmarks": [
+        {
+          "code": "HJ-A",
+          "mark": "SILL-HJA",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 0,
+          "height_m": 12.0
+        },
+        {
+          "code": "HJ-C",
+          "mark": "SILL-HJC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 0,
+          "height_m": 12.02
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        },
+        {
+          "code": "HJ-F",
+          "mark": "SILL-HJF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 10,
+          "height_m": 12.06
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-13",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-13",
+      "signed_at": "2026-11-15T11:35:00+08:00",
+      "east_m": 18,
+      "north_m": 22,
+      "actual_height_m": 12.0695,
+      "benchmarks": [
+        {
+          "code": "HJ-B",
+          "mark": "SILL-HJB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 0,
+          "north_m": 20,
+          "height_m": 12.03
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        },
+        {
+          "code": "HJ-G",
+          "mark": "SILL-HJG",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 40,
+          "height_m": 12.07
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-14",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-14",
+      "signed_at": "2026-11-16T15:00:00+08:00",
+      "east_m": 38,
+      "north_m": 38,
+      "actual_height_m": 12.099,
+      "benchmarks": [
+        {
+          "code": "HJ-F",
+          "mark": "SILL-HJF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 10,
+          "height_m": 12.06
+        },
+        {
+          "code": "HJ-H",
+          "mark": "SILL-HJH",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 40,
+          "height_m": 12.09
+        },
+        {
+          "code": "HJ-G",
+          "mark": "SILL-HJG",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 40,
+          "height_m": 12.07
+        },
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        }
+      ]
+    },
+    {
+      "card": "CARD-SK-01",
+      "site": "山口",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-SK01",
+      "signed_at": "2026-11-20T08:30:00+08:00",
+      "east_m": 130,
+      "north_m": 70,
+      "actual_height_m": 13.705,
+      "benchmarks": [
+        {
+          "code": "SK-A",
+          "mark": "SILL-SKA",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 120,
+          "north_m": 60,
+          "height_m": 13.64
+        },
+        {
+          "code": "SK-C",
+          "mark": "SILL-SKC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 160,
+          "north_m": 60,
+          "height_m": 13.74
+        },
+        {
+          "code": "SK-E",
+          "mark": "SILL-SKE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 80,
+          "height_m": 13.774
+        },
+        {
+          "code": "SK-F",
+          "mark": "SILL-SKF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 50,
+          "height_m": 13.65
+        }
+      ]
+    },
+    {
+      "card": "CARD-SK-02",
+      "site": "山口",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-SK02",
+      "signed_at": "2026-11-21T09:10:00+08:00",
+      "east_m": 150,
+      "north_m": 70,
+      "actual_height_m": 13.749,
+      "benchmarks": [
+        {
+          "code": "SK-C",
+          "mark": "SILL-SKC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 160,
+          "north_m": 60,
+          "height_m": 13.74
+        },
+        {
+          "code": "SK-D",
+          "mark": "SILL-SKD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 160,
+          "north_m": 100,
+          "height_m": 13.9
+        },
+        {
+          "code": "SK-E",
+          "mark": "SILL-SKE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 80,
+          "height_m": 13.774
+        },
+        {
+          "code": "SK-F",
+          "mark": "SILL-SKF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 50,
+          "height_m": 13.65
+        }
+      ]
+    },
+    {
+      "card": "CARD-SK-03",
+      "site": "山口",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-SK03",
+      "signed_at": "2026-11-22T10:25:00+08:00",
+      "east_m": 130,
+      "north_m": 90,
+      "actual_height_m": 13.79,
+      "benchmarks": [
+        {
+          "code": "SK-A",
+          "mark": "SILL-SKA",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 120,
+          "north_m": 60,
+          "height_m": 13.64
+        },
+        {
+          "code": "SK-B",
+          "mark": "SILL-SKB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 120,
+          "north_m": 100,
+          "height_m": 13.8
+        },
+        {
+          "code": "SK-E",
+          "mark": "SILL-SKE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 80,
+          "height_m": 13.774
+        },
+        {
+          "code": "SK-F",
+          "mark": "SILL-SKF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 50,
+          "height_m": 13.65
+        }
+      ]
+    },
+    {
+      "card": "CARD-SK-04",
+      "site": "山口",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-SK04",
+      "signed_at": "2026-11-23T11:40:00+08:00",
+      "east_m": 150,
+      "north_m": 90,
+      "actual_height_m": 13.838,
+      "benchmarks": [
+        {
+          "code": "SK-B",
+          "mark": "SILL-SKB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 120,
+          "north_m": 100,
+          "height_m": 13.8
+        },
+        {
+          "code": "SK-C",
+          "mark": "SILL-SKC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 160,
+          "north_m": 60,
+          "height_m": 13.74
+        },
+        {
+          "code": "SK-D",
+          "mark": "SILL-SKD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 160,
+          "north_m": 100,
+          "height_m": 13.9
+        },
+        {
+          "code": "SK-E",
+          "mark": "SILL-SKE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 80,
+          "height_m": 13.774
+        }
+      ]
+    },
+    {
+      "card": "CARD-SK-05",
+      "site": "山口",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-SK05",
+      "signed_at": "2026-11-24T13:00:00+08:00",
+      "east_m": 140,
+      "north_m": 62,
+      "actual_height_m": 13.694,
+      "benchmarks": [
+        {
+          "code": "SK-A",
+          "mark": "SILL-SKA",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 120,
+          "north_m": 60,
+          "height_m": 13.64
+        },
+        {
+          "code": "SK-C",
+          "mark": "SILL-SKC",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 160,
+          "north_m": 60,
+          "height_m": 13.74
+        },
+        {
+          "code": "SK-E",
+          "mark": "SILL-SKE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 80,
+          "height_m": 13.774
+        },
+        {
+          "code": "SK-F",
+          "mark": "SILL-SKF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 50,
+          "height_m": 13.65
+        }
+      ]
+    },
+    {
+      "card": "CARD-SK-06",
+      "site": "山口",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-SK06",
+      "signed_at": "2026-11-25T14:20:00+08:00",
+      "east_m": 140,
+      "north_m": 98,
+      "actual_height_m": 13.866,
+      "benchmarks": [
+        {
+          "code": "SK-B",
+          "mark": "SILL-SKB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 120,
+          "north_m": 100,
+          "height_m": 13.8
+        },
+        {
+          "code": "SK-D",
+          "mark": "SILL-SKD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 160,
+          "north_m": 100,
+          "height_m": 13.9
+        },
+        {
+          "code": "SK-E",
+          "mark": "SILL-SKE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 80,
+          "height_m": 13.774
+        },
+        {
+          "code": "SK-F",
+          "mark": "SILL-SKF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 50,
+          "height_m": 13.65
+        }
+      ]
+    },
+    {
+      "card": "CARD-HE-15",
+      "site": "河街",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-15",
+      "signed_at": "2026-12-07T09:30:00+08:00",
+      "late": true,
+      "east_m": 22,
+      "north_m": 18,
+      "actual_height_m": 12.072,
+      "benchmarks": [
+        {
+          "code": "HJ-D",
+          "mark": "SILL-HJD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 20,
+          "north_m": 20,
+          "height_m": 12.05
+        },
+        {
+          "code": "HJ-E",
+          "mark": "SILL-HJE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 10,
+          "north_m": 10,
+          "height_m": 12.027
+        },
+        {
+          "code": "HJ-F",
+          "mark": "SILL-HJF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 10,
+          "height_m": 12.06
+        },
+        {
+          "code": "HJ-H",
+          "mark": "SILL-HJH",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 40,
+          "north_m": 40,
+          "height_m": 12.09
+        }
+      ]
+    },
+    {
+      "card": "CARD-SK-07",
+      "site": "山口",
+      "survey": "SUR-HE-SHAN",
+      "datum": "DAT-HE-SHAN",
+      "relocation": "MOVE-SK07",
+      "signed_at": "2026-12-07T15:00:00+08:00",
+      "late": true,
+      "east_m": 145,
+      "north_m": 85,
+      "actual_height_m": 13.76,
+      "benchmarks": [
+        {
+          "code": "SK-B",
+          "mark": "SILL-SKB",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 120,
+          "north_m": 100,
+          "height_m": 13.8
+        },
+        {
+          "code": "SK-D",
+          "mark": "SILL-SKD",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 160,
+          "north_m": 100,
+          "height_m": 13.9
+        },
+        {
+          "code": "SK-E",
+          "mark": "SILL-SKE",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 80,
+          "height_m": 13.774
+        },
+        {
+          "code": "SK-F",
+          "mark": "SILL-SKF",
+          "survey": "SUR-HE-SHAN",
+          "east_m": 140,
+          "north_m": 50,
+          "height_m": 13.65
+        }
+      ]
+    }
+  ],
+  "benchmark_pool": [
+    {
+      "code": "HJ-A",
+      "mark": "SILL-HJA",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 0,
+      "north_m": 0,
+      "height_m": 12.0
+    },
+    {
+      "code": "HJ-B",
+      "mark": "SILL-HJB",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 0,
+      "north_m": 20,
+      "height_m": 12.03
+    },
+    {
+      "code": "HJ-C",
+      "mark": "SILL-HJC",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 20,
+      "north_m": 0,
+      "height_m": 12.02
+    },
+    {
+      "code": "HJ-D",
+      "mark": "SILL-HJD",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 20,
+      "north_m": 20,
+      "height_m": 12.05
+    },
+    {
+      "code": "HJ-E",
+      "mark": "SILL-HJE",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 10,
+      "north_m": 10,
+      "height_m": 12.027
+    },
+    {
+      "code": "HJ-F",
+      "mark": "SILL-HJF",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 40,
+      "north_m": 10,
+      "height_m": 12.06
+    },
+    {
+      "code": "HJ-G",
+      "mark": "SILL-HJG",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 10,
+      "north_m": 40,
+      "height_m": 12.07
+    },
+    {
+      "code": "HJ-H",
+      "mark": "SILL-HJH",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 40,
+      "north_m": 40,
+      "height_m": 12.09
+    },
+    {
+      "code": "SK-A",
+      "mark": "SILL-SKA",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 120,
+      "north_m": 60,
+      "height_m": 13.64
+    },
+    {
+      "code": "SK-B",
+      "mark": "SILL-SKB",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 120,
+      "north_m": 100,
+      "height_m": 13.8
+    },
+    {
+      "code": "SK-C",
+      "mark": "SILL-SKC",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 160,
+      "north_m": 60,
+      "height_m": 13.74
+    },
+    {
+      "code": "SK-D",
+      "mark": "SILL-SKD",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 160,
+      "north_m": 100,
+      "height_m": 13.9
+    },
+    {
+      "code": "SK-E",
+      "mark": "SILL-SKE",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 140,
+      "north_m": 80,
+      "height_m": 13.774
+    },
+    {
+      "code": "SK-F",
+      "mark": "SILL-SKF",
+      "survey": "SUR-HE-SHAN",
+      "east_m": 140,
+      "north_m": 50,
+      "height_m": 13.65
+    }
+  ]
+}
